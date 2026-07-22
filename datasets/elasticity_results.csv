@@ -1,0 +1,21 @@
+product_id,product_name,avg_PED,classification
+P001,Laptop Stand,-0.5022090458998055,Inelastic
+P002,Wireless Mouse,1.6284538028338005,Anomaly
+P003,Mechanical Keyboard,-0.31788916687961105,Inelastic
+P004,USB-C Hub,-0.33354723993155866,Inelastic
+P005,Monitor Arm,2.5048939256227194,Anomaly
+P006,Webcam 1080p,-0.6066070600281821,Inelastic
+P007,Bluetooth Headphones,-1.4949231741418623,Elastic
+P008,Ergonomic Chair,-0.026680757522885786,Inelastic
+P009,Desk Mat,-0.11697321643414231,Inelastic
+P010,HDMI Cable,-0.08805606263165994,Inelastic
+P011,External SSD 1TB,-0.5550897078670395,Inelastic
+P012,Smartphone Stand,-0.3305312081125349,Inelastic
+P013,Gaming Mouse,-2.0299253920892912,Elastic
+P014,Wireless Charger,-0.15689449106855874,Inelastic
+P015,Microphone,-3.6688964504102746,Elastic
+P016,Portable Monitor,-0.3334394193071541,Inelastic
+P017,Tablet Holder,-0.9711532233244589,Inelastic
+P018,Noise Cancelling Earbuds,-0.23100412483217936,Inelastic
+P019,Ring Light,-0.13672195242280277,Inelastic
+P020,Cable Organizer,-0.161462190050279,Inelastic
